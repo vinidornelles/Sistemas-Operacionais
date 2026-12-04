@@ -285,7 +285,7 @@ td {
   color: #0B6B43;
 }
 
-@media (max-width: 1050px) {
+@media (max-width: 1250px) {
   .dupla {
     grid-template-columns: minmax(0, 1fr);
     gap: 0;

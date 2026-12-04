@@ -15,6 +15,17 @@
   <main>
     <div class="controles">
       <section>
+        <h2>Cenários prontos</h2>
+        <div class="cenarios">
+          <button type="button" data-cenario="normal">1. Normal</button>
+          <button type="button" data-cenario="pesado">2. Desempate: mais pesado</button>
+          <button type="button" data-cenario="ram900">2. RAM de 900 MB</button>
+          <button type="button" data-cenario="jogo">3. Jogo de 500 MB</button>
+          <button type="button" data-cenario="editor">3. Editor de 900 MB</button>
+        </div>
+      </section>
+
+      <section>
         <h2>Parâmetros</h2>
         <form id="formParametros" novalidate>
           <label>RAM total (MB)
@@ -58,17 +69,6 @@
           <button type="submit">Abrir</button>
           <p id="erroApp" class="erro" role="alert"></p>
         </form>
-      </section>
-
-      <section>
-        <h2>Cenários prontos</h2>
-        <div class="cenarios">
-          <button type="button" data-cenario="normal">1. Normal</button>
-          <button type="button" data-cenario="pesado">2. Desempate: mais pesado</button>
-          <button type="button" data-cenario="ram900">2. RAM de 900 MB</button>
-          <button type="button" data-cenario="jogo">3. Jogo de 500 MB</button>
-          <button type="button" data-cenario="editor">3. Editor de 900 MB</button>
-        </div>
       </section>
     </div>
 
