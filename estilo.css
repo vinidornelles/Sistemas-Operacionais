@@ -1,0 +1,301 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #F5F8F3;
+  color: #17302A;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.4;
+}
+
+header {
+  background: #0F2A24;
+  color: #EAF4EC;
+  padding: 18px 28px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 28px;
+}
+
+header p {
+  margin: 2px 0 0;
+  color: #BFDCCB;
+}
+
+main {
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 20px;
+  padding: 20px 28px;
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+section {
+  background: #FDFEFC;
+  border: 1px solid #CFE0D3;
+  border-radius: 12px;
+  padding: 16px 18px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  margin: 0 0 12px;
+  font-size: 19px;
+}
+
+label {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 15px;
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  margin-top: 3px;
+  padding: 8px 10px;
+  border: 1px solid #7C958B;
+  border-radius: 8px;
+  background: #FDFEFC;
+  color: inherit;
+  font: inherit;
+}
+
+.trio {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 8px;
+}
+
+.marcar {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.marcar input {
+  width: 18px;
+  height: 18px;
+  margin: 0;
+}
+
+button {
+  padding: 9px 14px;
+  border: 0;
+  border-radius: 8px;
+  background: #0B6B43;
+  color: #FDFEFC;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0F2A24;
+}
+
+button:focus-visible,
+input:focus-visible,
+select:focus-visible {
+  outline: 3px solid #3DDC84;
+  outline-offset: 1px;
+}
+
+form button {
+  width: 100%;
+}
+
+.cenarios {
+  display: grid;
+  gap: 8px;
+}
+
+.cenarios button {
+  background: #E3EDE4;
+  color: #17302A;
+  text-align: left;
+}
+
+.cenarios button:hover {
+  background: #BFF0D3;
+}
+
+.erro {
+  margin: 8px 0 0;
+  color: #A33C0B;
+  font-weight: 600;
+}
+
+.erro:empty {
+  display: none;
+}
+
+.barra {
+  display: flex;
+  gap: 3px;
+  overflow-x: auto;
+}
+
+.pedaco {
+  flex: 1 0 0;
+  min-width: 82px;
+  padding: 12px 4px;
+  border-radius: 8px;
+  background: #CFE0D3;
+  text-align: center;
+  font-size: 15px;
+}
+
+.pedaco span,
+.pedaco strong {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.pedaco.sistema {
+  background: #0F2A24;
+  color: #EAF4EC;
+}
+
+.pedaco.tela {
+  background: #3DDC84;
+  color: #0F2A24;
+}
+
+.pedaco.livre {
+  border: 2px dashed #7C958B;
+  padding: 10px 2px;
+  background: none;
+}
+
+.dupla {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  gap: 20px;
+  align-items: start;
+}
+
+.lista {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.rotulo {
+  width: 132px;
+  padding: 5px 10px;
+  border-radius: 8px;
+  background: #0F2A24;
+  color: #EAF4EC;
+  font-weight: 600;
+}
+
+.rotulo small {
+  margin-left: 8px;
+  color: #BFDCCB;
+  font-weight: 400;
+  font-size: 14px;
+}
+
+.seta,
+.vazia {
+  color: #476058;
+}
+
+.vazia {
+  margin: 0 0 0 6px;
+}
+
+.processo {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 4px 6px 4px 10px;
+  border-radius: 8px;
+  background: #E3EDE4;
+}
+
+.mini {
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 13px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+}
+
+th,
+td {
+  padding: 7px 8px;
+  border-bottom: 1px solid #CFE0D3;
+  text-align: left;
+}
+
+.atingido {
+  color: #A33C0B;
+  font-weight: 600;
+}
+
+.acao {
+  margin-bottom: 16px;
+  padding-left: 14px;
+  border-left: 4px solid #CFE0D3;
+}
+
+.acao h3 {
+  margin: 0 0 4px;
+  font-size: 17px;
+}
+
+.acao p {
+  margin: 0 0 3px;
+}
+
+.acao .memoria {
+  margin-top: 8px;
+  font-weight: 600;
+}
+
+.acao .listas {
+  color: #476058;
+  font-family: Consolas, 'Courier New', monospace;
+  font-size: 15px;
+}
+
+.acao .morte {
+  display: table;
+  padding: 3px 10px;
+  border-radius: 6px;
+  background: #C2521A;
+  color: #FFF6F0;
+}
+
+.acao .fim {
+  color: #0B6B43;
+}
+
+@media (max-width: 1050px) {
+  .dupla {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+}
+
+@media (max-width: 800px) {
+  main {
+    grid-template-columns: minmax(0, 1fr);
+    padding: 16px;
+    gap: 0;
+  }
+}

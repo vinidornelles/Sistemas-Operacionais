@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador do lmkd</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <header>
+    <h1>Simulador do lmkd</h1>
+    <p>Low Memory Killer do Android 14: quem sai quando falta memória?</p>
+  </header>
+
+  <main>
+    <div class="controles">
+      <section>
+        <h2>Parâmetros</h2>
+        <form id="formParametros" novalidate>
+          <label>RAM total (MB)
+            <input id="ram" value="1000" autocomplete="off">
+          </label>
+          <div class="trio">
+            <label>Crítico
+              <input id="critico" value="72" autocomplete="off">
+            </label>
+            <label>Médio
+              <input id="medio" value="108" autocomplete="off">
+            </label>
+            <label>Alto
+              <input id="alto" value="144" autocomplete="off">
+            </label>
+          </div>
+          <label>Desempate
+            <select id="desempate">
+              <option value="antigo">Há mais tempo sem uso</option>
+              <option value="pesado">Mais pesado</option>
+            </select>
+          </label>
+          <button type="submit">Aplicar e reiniciar</button>
+          <p id="erroParametros" class="erro" role="alert"></p>
+        </form>
+      </section>
+
+      <section>
+        <h2>Abrir aplicativo</h2>
+        <form id="formApp" novalidate>
+          <label>Nome
+            <input id="nome" autocomplete="off">
+          </label>
+          <label>Tamanho (MB)
+            <input id="tamanho" autocomplete="off">
+          </label>
+          <label class="marcar">
+            <input type="checkbox" id="musica">
+            Toca música em segundo plano
+          </label>
+          <button type="submit">Abrir</button>
+          <p id="erroApp" class="erro" role="alert"></p>
+        </form>
+      </section>
+
+      <section>
+        <h2>Cenários prontos</h2>
+        <div class="cenarios">
+          <button type="button" data-cenario="normal">1. Normal</button>
+          <button type="button" data-cenario="pesado">2. Desempate: mais pesado</button>
+          <button type="button" data-cenario="ram900">2. RAM de 900 MB</button>
+          <button type="button" data-cenario="jogo">3. Jogo de 500 MB</button>
+          <button type="button" data-cenario="editor">3. Editor de 900 MB</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="resultado">
+      <section>
+        <h2 id="resumoMemoria">Memória</h2>
+        <div id="barra" class="barra"></div>
+      </section>
+
+      <div class="dupla">
+        <section>
+          <h2>Listas por nota</h2>
+          <div id="listas"></div>
+        </section>
+        <section>
+          <h2>Limites</h2>
+          <table>
+            <thead>
+              <tr><th>Livre abaixo de</th><th>Nota mínima</th><th>Situação</th></tr>
+            </thead>
+            <tbody id="limites"></tbody>
+          </table>
+        </section>
+      </div>
+
+      <section>
+        <h2>Passo a passo</h2>
+        <div id="historico"></div>
+      </section>
+    </div>
+  </main>
+
+  <script src="simulador.js"></script>
+  <script src="cenarios.js"></script>
+  <script src="tela.js"></script>
+</body>
+</html>
